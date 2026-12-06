@@ -176,3 +176,7 @@ Sistemin uzun vadeli başarısı için aşağıdaki belgeleri inceleyiniz:
 ## 👨‍💻 Geliştirici Bilgisi
 **Afet-Rota-AI Team** | TUA Astrohackathon 2026 Projesi
 *Absolute Global Ecosystem (Aethel-Omega Final Handover)*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
